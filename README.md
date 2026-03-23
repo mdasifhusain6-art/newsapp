@@ -31,4 +31,4 @@ Check out the app in action:
 
 ---
 
-**Author**: Md Asif Husain
+**Develop by **: Md Asif Husain
