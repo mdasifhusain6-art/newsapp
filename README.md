@@ -23,11 +23,11 @@ This project is powered by [NewsAPI](https://newsapi.org/).
 
 Check out the app in action:
 
-- [Screenshot 1](#)
-- [Screenshot 2](#)
-- [Screenshot 3](#)
+- [Screenshot 1](https://drive.google.com/file/d/1fbnGW0sxQ_mKW_nS0Bcd366ssxj8VXgM/view?usp=drive_link)
+- [Screenshot 2](https://drive.google.com/file/d/1eJ5_hho4F4UvP-u5qWD7UYSymkapF8-C/view?usp=drive_link)
+- [Screenshot 3](https://drive.google.com/file/d/1omAeV9jo0jbyKiv30jk88-6GukDZCbpO/view?usp=drive_link)
 
-🎥 [Watch App Review Video](#)
+🎥 [Watch App Review Video](https://drive.google.com/file/d/1k4zga8UG7g9K-wKTeTdGZk9wG594-oTa/view?usp=drive_link)
 
 ---
 
